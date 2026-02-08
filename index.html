@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORGE | Elite Fitness Transformation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">FOR<span>GE</span></a>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#membership" class="nav-link">Membership</a></li>
+                <li><a href="#process" class="nav-link">Process</a></li>
+                <li><a href="#testimonials" class="nav-link">Results</a></li>
+                <li><a href="#schedule-call" class="btn btn-primary nav-cta">Join Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <video src="video/myVid.mp4" autoplay muted loop></video>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    FORGE YOUR <span>LEGEND</span>
+                </h1>
+                <p class="hero-subtitle">International premium fitness ecosystem where elite athletes and transformation seekers unite. 12-week guaranteed results or your money back.</p>
+                <div class="hero-buttons">
+                    <a href="#membership" class="btn btn-primary">Join Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="#programs" class="btn btn-secondary">View Programs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">REDEFINE <span>POSSIBLE</span></h2>
+                <p class="section-subtitle">We don't just build bodies. We forge mental resilience, elite performance, and unbreakable character.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Beyond Fitness. A <span class="display-font" style="color:var(--primary)">Movement</span>.</h2>
+                    <p>FORGE is engineered for those who reject mediocrity. Our integrated ecosystem combines cutting-edge biomechanics, nutritional neuroscience, and community accountability to deliver transformations that last.</p>
+                    <p>With locations in 8 global capitals and a digital platform serving 50,000+ members, we've redefined what a fitness brand can achieve.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="98">98</div>
+                            <div class="stat-label">Satisfaction Rate</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="12">12</div>
+                            <div class="stat-label">Weeks to Transform</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="24">24</div>
+                            <div class="stat-label">Expert Coaches</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Our Philosophy</h3>
+                    <p>Strength is not just physical capacity; it's the mental fortitude to push when everything screams stop. Our methodology is built on three pillars:</p>
+                    <ul style="list-style:none; margin-top:1.5rem;">
+                        <li style="padding:1rem 0; border-bottom:1px solid rgba(255,255,255,0.05);"><i class="fas fa-dumbbell" style="color:var(--primary); margin-right:1rem;"></i> <strong>Scientific Programming:</strong> Evidence-based periodization</li>
+                        <li style="padding:1rem 0; border-bottom:1px solid rgba(255,255,255,0.05);"><i class="fas fa-brain" style="color:var(--accent); margin-right:1rem;"></i> <strong>Mindset Engineering:</strong> Cognitive behavioral techniques</li>
+                        <li style="padding:1rem 0;"><i class="fas fa-users" style="color:var(--primary); margin-right:1rem;"></i> <strong>Tribe Dynamics:</strong> Competitive community accountability</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ELITE <span>PROGRAMS</span></h2>
+                <p class="section-subtitle">Specialized training systems engineered for specific performance outcomes.</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-img program-img1"></div>
+                    <div class="program-content">
+                        <h3 class="program-title">Strength Arsenal</h3>
+                        <p class="program-desc">Maximize raw power with Olympic lifting, strongman implements, and progressive overload cycles.</p>
+                        <a href="#membership" class="btn btn-secondary" style="padding:0.8rem 1.5rem;">Explore</a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-img program-img2"></div>
+                    <div class="program-content">
+                        <h3 class="program-title">Metabolic Incineration</h3>
+                        <p class="program-desc">High-intensity protocols designed to accelerate fat loss while preserving muscle mass.</p>
+                        <a href="#membership" class="btn btn-secondary" style="padding:0.8rem 1.5rem;">Explore</a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-img program-img3"></div>
+                    <div class="program-content">
+                        <h3 class="program-title">Hybrid Performance</h3>
+                        <p class="program-desc">Combine strength, conditioning, and mobility for complete athletic capability.</p>
+                        <a href="#membership" class="btn btn-secondary" style="padding:0.8rem 1.5rem;">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Section -->
+    <section id="membership" class="membership">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">MEMBERSHIP <span>TIERS</span></h2>
+                <p class="section-subtitle">Select your level of commitment. All plans include nutrition tracking and community access.</p>
+            </div>
+            <div class="plans-container">
+                <div class="plan-card">
+                    <h3 class="plan-title">FOUNDATION</h3>
+                    <div class="plan-price">$99<span>/month</span></div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Full gym access</li>
+                        <li><i class="fas fa-check"></i> Basic group classes</li>
+                        <li><i class="fas fa-times" style="color:var(--gray);"></i> Personal coaching</li>
+                        <li><i class="fas fa-times" style="color:var(--gray);"></i> Recovery lounge</li>
+                    </ul>
+                    <a href="#schedule-call" class="btn btn-secondary" style="width:100%;">Start Foundation</a>
+                </div>
+                <div class="plan-card popular">
+                    <div class="plan-badge">MOST POPULAR</div>
+                    <h3 class="plan-title">ELITE</h3>
+                    <div class="plan-price">$249<span>/month</span></div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> 24/7 premium access</li>
+                        <li><i class="fas fa-check"></i> All group classes</li>
+                        <li><i class="fas fa-check"></i> 4 personal sessions/month</li>
+                        <li><i class="fas fa-check"></i> Recovery & spa access</li>
+                    </ul>
+                    <a href="#schedule-call" class="btn btn-primary" style="width:100%;">Become Elite</a>
+                </div>
+                <div class="plan-card">
+                    <h3 class="plan-title">LEGACY</h3>
+                    <div class="plan-price">$499<span>/month</span></div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Everything in Elite</li>
+                        <li><i class="fas fa-check"></i> Unlimited personal training</li>
+                        <li><i class="fas fa-check"></i> Biomechanics assessment</li>
+                        <li><i class="fas fa-check"></i> VIP event invitations</li>
+                    </ul>
+                    <a href="#schedule-call" class="btn btn-secondary" style="width:100%;">Join Legacy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="video-container">
+            <div class="video-overlay"></div>
+            <video id="hero-video" autoplay muted loop playsinline>
+                <source src="video/promoVid.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">THE <span>PROCESS</span></h2>
+                <p class="section-subtitle">Your transformation journey, meticulously engineered.</p>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-user-plus"></i></div>
+                    <h3 class="step-title">Assessment</h3>
+                    <p>Comprehensive biometric screening and goal alignment session.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-dumbbell"></i></div>
+                    <h3 class="step-title">Custom Programming</h3>
+                    <p>Personalized training and nutrition plan based on your data.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-fire"></i></div>
+                    <h3 class="step-title">Execution</h3>
+                    <p>Guided implementation with daily accountability and form correction.</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon"><i class="fas fa-trophy"></i></div>
+                    <h3 class="step-title">Transformation</h3>
+                    <p>Weekly progress tracking and protocol optimization for continuous results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <!-- <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">PROVEN <span>RESULTS</span></h2>
+                <p class="section-subtitle">Hear from members who transformed their bodies and lives.</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I lost 42lbs of fat and gained 15lbs of muscle in 16 weeks. FORGE's system is scientifically bulletproof."</p>
+                    <div class="testimonial-author">Marcus Chen</div>
+                    <div class="testimonial-role">Software Engineer, 12-week transformation</div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section class="testimonial-section">
+  <h2 class="section-title">What Our Members Say</h2>
+
+  <div class="testimonial-slider" id="testimonialSlider">
+    <div class="testimonial-track">
+
+      <div class="testimonial-card">
+        <img src="image/eight.jpg">
+        <p>Best gym experience ever. Trainers push you beyond limits and the vibe is unreal.</p>
+        <h4>Ali Raza</h4>
+        <span>Fitness Member</span>
+      </div>
+
+      <div class="testimonial-card">
+        <img src="image/eleven.jpg">
+        <p>Best gym experience ever. Trainers push you beyond limits and the vibe is unreal.</p>
+        <h4>Ali Raza</h4>
+        <span>Fitness Member</span>
+      </div>
+
+      <div class="testimonial-card">
+        <img src="image/twelve.jpg">
+        <p>Best gym experience ever. Trainers push you beyond limits and the vibe is unreal.</p>
+        <h4>Ali Raza</h4>
+        <span>Fitness Member</span>
+      </div>
+
+    </div>
+
+    <div class="testimonial-pagination"></div>
+  </div>
+</section>
+
+
+    <!-- CTA & Footer -->
+    <section class="cta-section" id="schedule-call">
+        <div class="container">
+            <h2 class="cta-title">READY TO <span>FORGE</span> YOUR LEGACY?</h2>
+            <p class="section-subtitle">Book a free strategy session with our head coach. No commitment required.</p>
+            <button id="schedule-btn" class="btn btn-primary" style="margin-top:3rem;">
+                Schedule Free Call <i class="fas fa-calendar-check"></i>
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">FORGE</div>
+                    <p style="color:rgba(255,255,255,0.7); margin-bottom:1.5rem;">Elite fitness transformation ecosystem.</p>
+                    <div style="display:flex; gap:1rem;">
+                        <a href="#" style="color:rgba(255,255,255,0.7); font-size:1.2rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color:rgba(255,255,255,0.7); font-size:1.2rem;"><i class="fab fa-youtube"></i></a>
+                        <a href="#" style="color:rgba(255,255,255,0.7); font-size:1.2rem;"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="#programs">Strength Training</a></li>
+                        <li><a href="#programs">Fat Loss</a></li>
+                        <li><a href="#programs">Athletic Performance</a></li>
+                        <li><a href="#programs">Online Coaching</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About FORGE</a></li>
+                        <li><a href="#">Locations</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#schedule-call">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Guarantee Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 FORGE Fitness International. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Schedule Call Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Schedule Call</h3>
+                <button class="close-modal" id="close-modal">&times;</button>
+            </div>
+            <form id="schedule-form">
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" class="form-control" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" placeholder="Your goals and questions..." rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;">Request Call Back</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- AI Chat Widget -->
+    <div class="chat-container">
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <h4 class="chat-title">Our Team</h4>
+                <button class="close-chat" id="close-chat">&times;</button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">
+                    <p>Hello! I'm your FORGE assistant. Ask me about our programs, pricing, or training philosophy.</p>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Type your message...">
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+        <button class="chat-btn" id="chat-btn">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <script src='script.js'> </script>
+<script>
+const slider = document.getElementById("testimonialSlider");
+const track = slider.querySelector(".testimonial-track");
+const slides = Array.from(track.children);
+const pagination = slider.querySelector(".testimonial-pagination");
+
+let index = 0;
+let startX = 0;
+let isDragging = false;
+
+function updateSlider() {
+  track.style.transform = `translateX(-${index * 100}%)`;
+
+  slides.forEach(s => s.classList.remove("active"));
+  slides[index].classList.add("active");
+
+  document.querySelectorAll(".testimonial-pagination span")
+    .forEach(dot => dot.classList.remove("active"));
+  pagination.children[index].classList.add("active");
+}
+
+slides.forEach((_, i) => {
+  const dot = document.createElement("span");
+  dot.addEventListener("click", () => {
+    index = i;
+    updateSlider();
+  });
+  pagination.appendChild(dot);
+});
+
+updateSlider();
+
+// ---- Swipe / Drag Logic ----
+
+slider.addEventListener("pointerdown", e => {
+  isDragging = true;
+  startX = e.clientX;
+  slider.setPointerCapture(e.pointerId);
+});
+
+slider.addEventListener("pointerup", e => {
+  if (!isDragging) return;
+  isDragging = false;
+
+  let diff = e.clientX - startX;
+
+  if (diff > 70 && index > 0) {
+    index--;
+  } else if (diff < -70 && index < slides.length - 1) {
+    index++;
+  }
+
+  updateSlider();
+});
+
+slider.addEventListener("pointercancel", () => {
+  isDragging = false;
+});
+</script>
+
+</body>
+</html>
